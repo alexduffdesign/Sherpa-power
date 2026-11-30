@@ -317,70 +317,6 @@
         "heading_gradient": ""
       }
     },
-    "revealed_image_on_scroll_R86NKc": {
-      "type": "revealed-image-on-scroll",
-      "settings": {
-        "image": "shopify://shop_images/Hero_Image02.jpg",
-        "subheading": "",
-        "title": "Meet The Sherpa Range",
-        "background": "",
-        "text_color_inside": "#ffffff",
-        "text_color_outside": "#000000"
-      }
-    },
-    "collection_list_GNtmzh": {
-      "type": "collection-list",
-      "blocks": {
-        "collection_7JY66t": {
-          "type": "collection",
-          "settings": {
-            "collection": "x-pro-portable-power-stations",
-            "subheading": "",
-            "title": "",
-            "url": "",
-            "heading_tag": "h2",
-            "text_position": "place-self-center text-center",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_9rXQjE": {
-          "type": "collection",
-          "settings": {
-            "collection": "peak-portable-power-stations",
-            "subheading": "",
-            "title": "",
-            "url": "",
-            "heading_tag": "h2",
-            "text_position": "place-self-center text-center",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 30
-          }
-        }
-      },
-      "block_order": [
-        "collection_7JY66t",
-        "collection_9rXQjE"
-      ],
-      "settings": {
-        "full_width": true,
-        "stack_collections": true,
-        "collections_per_row": 3,
-        "show_progress_bar": false,
-        "subheading": "",
-        "title": "",
-        "content": "",
-        "link_url": "",
-        "link_text": "",
-        "background": "",
-        "background_gradient": "",
-        "text_color": "",
-        "heading_color": "",
-        "heading_gradient": ""
-      }
-    },
     "testimonials_ReBWKB": {
       "type": "testimonials",
       "blocks": {
@@ -462,8 +398,6 @@
     "text_with_icons_zNdwDf",
     "text_with_icons_pX6WBM",
     "images_with_text_scrolling_Py9qMT",
-    "revealed_image_on_scroll_R86NKc",
-    "collection_list_GNtmzh",
     "testimonials_ReBWKB"
   ]
 }
