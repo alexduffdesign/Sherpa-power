@@ -124,12 +124,6 @@
             "liquid": "<a href=\"https://www.batteriesandsolar.co.uk/blog/blog-1/the-secret-to-endless-summer-adventures-17\">Batteries & Solar Ltd</a>"
           }
         },
-        "liquid_NVqdjQ": {
-          "type": "liquid",
-          "settings": {
-            "liquid": "<a href=\"https://www.promarinestore.co.uk/\">ProMarineStore</a>"
-          }
-        },
         "liquid_qdqAqM": {
           "type": "liquid",
           "settings": {
@@ -142,7 +136,6 @@
         "richtext_ym3B7i",
         "richtext_6GPUAz",
         "liquid_qcGNP7",
-        "liquid_NVqdjQ",
         "liquid_qdqAqM"
       ],
       "settings": {
